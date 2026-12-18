@@ -1,0 +1,17 @@
+{
+  "name": "aureon-ai-monorepo",
+  "version": "2.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/web",
+    "apps/desktop",
+    "services/api-gateway",
+    "packages/shared-types"
+  ],
+  "scripts": {
+    "web:dev": "npm --prefix apps/web run dev",
+    "web:build": "npm --prefix apps/web run build",
+    "api:start": "npm --prefix services/api-gateway start",
+    "desktop:start": "npm --prefix apps/desktop start"
+  }
+}
